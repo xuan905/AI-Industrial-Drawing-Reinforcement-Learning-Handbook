@@ -1,0 +1,16 @@
+numpy
+matplotlib
+networkx
+h5py
+cadquery
+pyvista
+trimesh
+meshio
+scipy
+pandas
+opencv-python
+torch
+tensorflow
+scikit-learn
+pytest
+pyyaml
